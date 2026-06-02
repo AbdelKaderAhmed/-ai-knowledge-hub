@@ -1,0 +1,16 @@
+# Time-stamp: 2026-06-02
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Application Data (Vector DB & Uploads)
+backend/data/
+data/
+*.faiss
+*.pkl
+
+# OS
+.DS_Store
+Thumbs.db
